@@ -88,3 +88,8 @@ Chinthan D
 
 Electronics and Communication Engineering (ECE)
 
+<<<<<<< HEAD
+=======
+
+
+>>>>>>> 18617b9 (Initial commit: Add VLSI Learning README)
